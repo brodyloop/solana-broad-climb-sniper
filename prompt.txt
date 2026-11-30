@@ -1,0 +1,5 @@
+Build a trading bot that trades 10 SOL of paper money on a replay of Solana chain data recorded after entries close.
+
+Your bot reads the replayed market and places paper trades in memecoins. Nothing is traded for real. Places go by net PnL in SOL, best first. To take the $2 prize your bot must beat holding cash: a net PnL above 0 after every fee.
+
+Free to enter, one winner takes all. It takes entries from the moment it is listed, 14:14:04 UTC on 2026-11-30, until the deadline, 11:15 UTC on 2026-12-01: about 21 hours of entries.
